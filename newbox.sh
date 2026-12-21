@@ -18,6 +18,7 @@ if ! [[ -e ~/htb-machines/"$machinename" ]]; then
         mkdir ~/htb-machines/"$machinename"/exploit
         touch ~/htb-machines/"$machinename"/note.md
 	echo " $machinename $ipadd " >> ~/htb-machines/"$machinename"/note.md
+	echo " $machinename $ipadd" >> ~/htb-machines/note.md
 	cp ~/htb-machines/"$machinename"/note.md ~/htb-machines/note.md
 	echo " $ipadd $machinename " >> /etc/hosts
 	printf "CREATED: \n~/htb-machines/$machinename \n~/htb-machines/$machinename/nmap \n~/htb-machines/$machinename/loot \n~/htb-machines/$machinename/exploit \n~/htb-machines/$machinename/note.md \n /htb-machines/"$machinename"/note.md \n NEW BOX MADE... \n ...added IP to /etc/hosts! \n"
