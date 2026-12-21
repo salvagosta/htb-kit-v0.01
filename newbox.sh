@@ -12,8 +12,7 @@ machinename=$1
 ipadd=$2
  
 if ! [[ -e ~/htb-machines/"$machinename" ]]; then
-        mkdir ~/htb-machines/
-	mkdir ~/htb-machines/"$machinename"
+	mkdir - p ~/htb-machines/"$machinename"
         mkdir ~/htb-machines/"$machinename"/nmap
         mkdir ~/htb-machines/"$machinename"/loot
         mkdir ~/htb-machines/"$machinename"/exploit
@@ -21,8 +20,7 @@ if ! [[ -e ~/htb-machines/"$machinename" ]]; then
 	echo " $machinename $ipadd " >> ~/htb-machines/"$machinename"/note.md
 	cp ~/htb-machines/"$machinename"/note.md ~/htb-machines/note.md
 	echo " $ipadd $machinename " >> /etc/hosts
-	echo "CREATED: ~/htb/$name \n ~/htb/$name/nmap \n ~/htb/
-	$name/loot \n ~/htb/$name/exploit \n ~/htb/$name/note.md \n NEW BOX MADE and added IP to /etc/hosts !"
+	printf "CREATED: \n~/htb-machines/$machinename \n~/htb-machines/$machinename/nmap \n~/htb-machines/$machinename/loot \n~/htb-machines/$machinename/exploit \n~/htb-machines/$machinename/note.md \n /htb-machines/"$machinename"/note.md \n NEW BOX MADE... \n ...added IP to /etc/hosts! \n"
 else
 	echo "This machine already exists! Exiting without saving..."
 	exit 1
