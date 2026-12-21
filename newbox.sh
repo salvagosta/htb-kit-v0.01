@@ -12,7 +12,7 @@ machinename=$1
 ipadd=$2
  
 if ! [[ -e ~/htb-machines/"$machinename" ]]; then
-	mkdir - p ~/htb-machines/"$machinename"
+	mkdir -p ~/htb-machines/"$machinename"
         mkdir ~/htb-machines/"$machinename"/nmap
         mkdir ~/htb-machines/"$machinename"/loot
         mkdir ~/htb-machines/"$machinename"/exploit
